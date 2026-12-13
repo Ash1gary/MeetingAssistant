@@ -22,7 +22,7 @@ jobs:
 
       - name: Build EXE
         run: |
-          pyinstaller --noconfirm --clean --onefile --windowed --name MeetingAssistant --collect-all sounddevice --collect-all PySide6 main.py
+          pyinstaller --noconfirm --clean --onefile --windowed --name MeetingAssistant --collect-all sounddevice --collect-all PySide6 meeting_assistant/main.py
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
